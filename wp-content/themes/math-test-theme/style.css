@@ -1,0 +1,14 @@
+/*
+Theme Name:  Math Test Theme
+Theme URI:   https://example.com
+Description: Lightweight, SEO-focused theme for math test marketplace.
+Version:     1.0.0
+Author:      Math Test Marketplace
+License:     GPL-2.0+
+Text Domain: math-test-theme
+*/
+
+/*
+ * This file intentionally contains only the theme header comment.
+ * All actual styles are in assets/css/style.css, loaded via functions.php.
+ */
